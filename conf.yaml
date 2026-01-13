@@ -1,0 +1,13 @@
+﻿collections:
+  - name: "Test1"
+    url: "https://nikodev90.github.io/colorworldlevels/Test1.zip"
+    cacheId: "1"
+  - name: "Test2"
+    url: "https://nikodev90.github.io/colorworldlevels/Test2.zip"
+    cacheId: "1"
+  - name: "Test3"
+    url: "https://nikodev90.github.io/colorworldlevels/Test3.zip"
+    cacheId: "1"
+  - name: "Test4"
+    url: "https://nikodev90.github.io/colorworldlevels/Test4.zip"
+    cacheId: "1"  
